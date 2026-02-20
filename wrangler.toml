@@ -1,0 +1,6 @@
+name = "interpoll-bot-router"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+RENDER_URL = "https://interpoll.onrender.com"
